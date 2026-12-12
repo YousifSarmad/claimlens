@@ -1,0 +1,21 @@
+[project]
+name = "claimlens-demo"
+version = "0.1.0"
+description = "Receipt photo to pre-filled insurance claim with Donut, confidence scoring and rule checks"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gradio>=6.33.0",
+    "pillow>=13.0.0",
+    "protobuf>=7.36.2",
+    "sentencepiece>=0.2.3",
+    "torch>=2.15.0",
+    "transformers>=5.26.0",
+]
+
+[project.scripts]
+claimlens-demo = "claimlens_demo:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
