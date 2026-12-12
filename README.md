@@ -9,7 +9,7 @@
 ![Hugging Face](https://img.shields.io/badge/🤗_Transformers-Donut-FFD21E)
 ![Gradio](https://img.shields.io/badge/Gradio-F97316?logo=gradio&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white)
-
+ 
 <img src="assets/fast-lane.jpg" alt="ClaimLens drafting a clinic receipt into a claim in the fast lane" width="900">
 
 </div>
