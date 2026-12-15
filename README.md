@@ -104,4 +104,4 @@ Built for MMAI 5500 *Neural Networks & Deep Learning in Business* at the Schulic
 
 Based on [Kim et al., *OCR-free Document Understanding Transformer*, ECCV 2022](https://arxiv.org/abs/2111.15664).
 
-**Yousif Sarmad** · [LinkedIn](https://www.linkedin.com/in/yousif-sarmad-16794692) · [Portfolio](https://portfolio.yousif-sarmad.workers.dev)
+**Yousif Sarmad** · [LinkedIn](https://www.linkedin.com/in/yousif-sarmad) · [Portfolio](https://portfolio.yousif-sarmad.workers.dev)
